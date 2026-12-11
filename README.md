@@ -65,3 +65,7 @@ tag = material name.
 ## example
 
 there's an example plugin in `src/test/java/com/meshkit/example`, run it with `./gradlew run`
+
+this me with suzanne, what think?
+<img width="388" height="329" alt="image" src="https://github.com/user-attachments/assets/54009abb-a263-4275-bc64-4ec7cf9519a6" />
+
